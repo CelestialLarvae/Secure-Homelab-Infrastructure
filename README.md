@@ -385,6 +385,7 @@ The configuration file does not require a file extension. A `.conf` extension ca
 ```bash
 sudo nano /etc/nginx/sites-available/homelab
 ```
+<img width="777" height="681" alt="1795470437330" src="https://github.com/user-attachments/assets/15e40d8f-3fc3-46da-92cb-e41e2e8e7a9c" />
 
 ### Example Configuration
 
